@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hungergames",
+  "version": "${version}",
+  "name": "Server Hunger Games",
+  "description": "Server-side Hunger Games: random plains spawn, shrinking barrier, loot chests.",
+  "authors": ["Endychan"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["xah0b.hungergames.HungerGamesMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
